@@ -23,5 +23,5 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh release create "$GITHUB_REF_NAME" --generate-notes --title "$GITHUB_REF_NAME" target/release/triangle \
-            || gh release upload "$GITHUB_REF_NAME" target/release/triangle --clobber
+          gh release create "$GITHUB_REF_NAME" --generate-notes --title "$GITHUB_REF_NAME" target/release/setting_up \
+            || gh release upload "$GITHUB_REF_NAME" target/release/setting_up --clobber
