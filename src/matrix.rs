@@ -5,6 +5,7 @@ pub struct Matrix {
 }
 
 impl Matrix {
+	
 	pub fn draw(&self) {
 		for row in &self.data {
 			for char in row {
