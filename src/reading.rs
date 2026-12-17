@@ -13,8 +13,8 @@ pub fn parse_file_to_matrix(args: &Vec<String>) -> Matrix {
 		.collect();
 
 	Matrix {
-		rows: lines.len() as i32,
-		cols: lines[0].len() as i32,
+		rows: lines.len(),
+		cols: lines[0].len(),
 		data: lines
 			.iter()
 			.map(|line| {
